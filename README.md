@@ -1,4 +1,4 @@
-# ELEC4-Python-Vila
+# ELEC4-Python-Untal
 
 **Full name:** Bhing Marrie Claire S. Untal  
 **Section:** IV-BSIT C  
