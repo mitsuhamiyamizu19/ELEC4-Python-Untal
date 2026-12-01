@@ -1,0 +1,3 @@
+10,Bhing Marrie Claire Untal,IV BSCS-B,94.00
+20,Andrea Dela Cruz,IV BSCS-A,92.00
+30,Mica Soriano,IV BSIT-C,89.00
